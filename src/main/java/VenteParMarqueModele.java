@@ -1,0 +1,2 @@
+public class VenteParMarqueModele {
+}
